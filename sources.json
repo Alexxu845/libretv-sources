@@ -1,6 +1,6 @@
 {
   "name": "影视源分类单（自动更新）",
-  "version": 4,
+  "version": 5,
   "sources": [
     { "name": "FreeOK", "url": "https://www.freeokk.pro/api.php/provide/vod", "detail": "https://www.freeokk.pro", "isAdult": false },
     { "name": "360资源", "url": "https://360zy.com/api.php/provide/vod", "detail": "https://360zy.com", "isAdult": false },
@@ -11,6 +11,7 @@
   ],
   "liveSources": [
     { "name": "中国电视台（精选 26 频道）", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Alexxu845/libretv-sources/main/cn.m3u" },
-    { "name": "俄罗斯电视台 (iptv-org)", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u" }
+    { "name": "俄罗斯电视台（精选 27 频道）", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Alexxu845/libretv-sources/main/ru.m3u" },
+    { "name": "俄罗斯电视台 (iptv-org 完整列表)", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u" }
   ]
 }
